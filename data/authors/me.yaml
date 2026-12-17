@@ -1,0 +1,70 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Xingqiu He
+  given: Xingqiu
+  family: He
+  alternate: '贺行遒'
+  pronunciation: ''
+  pronouns: ''
+postnominals: []
+status:
+  icon: ''
+role: Postdoctoral Researcher
+bio: |
+  I am currently a Postdoctoral Researcher at Fudan University, focusing on Non-Terrestrial Networks. Prior to that, I was a research fellow at Singapore University of Technology and Design (SUTD). I received the B.S. degree in communication engineering and the Ph.D. degree in communication and information system from University of Electronic Science and Technology of China (UESTC) in 2015 and 2022, respectively.
+  
+  My research interests include mobile edge computing, reinforcement learning, semantic communication, and non-terrestrial networks.
+
+affiliations:
+  - name: Fudan University
+
+links:
+  - icon: at-symbol
+    url: mailto:hexqiu@gmail.com
+    label: Email
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=YFJagJ8AAAAJ&hl=en&oi=ao
+    label: Google Scholar
+  - icon: brands/github
+    url: https://github.com/XingqiuHe
+    label: GitHub
+
+interests:
+  - Mobile Edge Computing
+  - Reinforcement Learning
+  - Semantic Communication
+  - Non-Terrestrial Networks
+
+education:
+  - degree: PhD Communication and Information System
+    institution: University of Electronic Science and Technology of China (UESTC)
+    end: 2022-01-01
+  - degree: BS Communication Engineering
+    institution: University of Electronic Science and Technology of China (UESTC)
+    end: 2015-01-01
+
+experience:
+  - role: Postdoctoral Researcher
+    org: Fudan University
+    start: 2023-12-01
+    summary: Research on Non-Terrestrial Networks in the INC Lab.
+  - role: Research Fellow
+    org: Singapore University of Technology and Design (SUTD)
+  - role: Research Intern
+    org: Huawei Noah's Ark Lab
+    start: 2018-12-01
+    end: 2019-06-30
+    summary: Participated in exploratory research on neural architecture search.
+
+awards:
+  - title: Best Paper Award
+    awarder: International Conference on Intelligent Systems, Communications and Computer Networks
+    date: '2026-01-01'
+  - title: Best Paper Award
+    awarder: IEEE iWRF&AT
+    date: '2024-01-01'
+  - title: Best Paper Award
+    awarder: IEEE ICCC
+    date: '2024-01-01'
